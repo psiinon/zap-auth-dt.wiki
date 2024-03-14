@@ -13,5 +13,3 @@ You do not need to do this if you have already done it as part of identifying th
 ### Action: Change the session handling to Auto Detect - unless you have had to identify these details yourself
 
 ### Next step: [Test your context](contexttest)
-
-Background: more details etc
