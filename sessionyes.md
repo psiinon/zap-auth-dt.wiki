@@ -6,5 +6,7 @@ Update the ZAP context created by the Auth Tester:
 
 Otherwise it will get overwritten if you run the Authentication Tester again. It also help you keep track of what you have changed.
 
+### Action: Change the Session handling to use the details you have identified
+
 ### Next step: [Identify a verification URL](noverif)
 
