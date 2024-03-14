@@ -3,4 +3,6 @@
 * [Yes](sessionyes)
 * [No](support)
 
-Background: give some more details and links..
+#### Background
+
+ZAP has failed to identify your app's session handling, so you will need to do that.
