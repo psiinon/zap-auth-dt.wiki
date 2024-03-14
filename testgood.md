@@ -13,4 +13,8 @@ Otherwise it will get overwritten if you run the Authentication Tester again. It
 
 ### Next step: [Test your context](contexttest)
 
-Background: more details etc
+#### Background
+
+The Authentication Tester worked, but the context it created will have been changed to use the session and verification details ZAP identified.
+
+It is best to change them back in case anything changes in the future.
