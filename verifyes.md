@@ -2,10 +2,9 @@
 
 Update the ZAP context created by the Auth Tester:
 
-### Action: Change the verification to use the details you have identified
+### Action: Change the Context name
 
-### Action: Change the session handling to Auto Detect
+Otherwise it will get overwritten if you run the Authentication Tester again. It also help you keep track of what you have changed.
 
-Next step: [Test your context](contexttest)
+### Next step: [Identify a verification URL](noverif)
 
-Background: more details etc
