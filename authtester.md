@@ -6,3 +6,4 @@ Choose one of:
 * [Fails to find username or password field](nofields)
 * [Fails to identify session](nosession)
 * [Fails to identify verification URL](noverif)
+* [Everything passes](testgood)
