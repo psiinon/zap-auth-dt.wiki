@@ -18,4 +18,4 @@ Specify:
 
 ### Action 3: Run the Automation plan
 
-Next step: [Check the test automation plan](aftest1)
+### Next step: [Check the test automation plan](aftest1)
