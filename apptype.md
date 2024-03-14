@@ -1,4 +1,7 @@
 ## Question: What type of app is it?
 
-* [A web based UI](appweb)
+* [A modern web based UI](appmod)
+* [A traditional web based UI](appmod)
 * [An API](appapi)
+
+Background: explain how to tell the difference between traditional and modern..
