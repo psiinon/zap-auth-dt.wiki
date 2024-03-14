@@ -2,7 +2,7 @@
 
 You will need to make sure ZAP can launch browsers.
 
-### Action 1: Update all add-on and try again
+### Action 1: Update all add-ons and try again
 
 If this works you can go back to the previous step.
 
