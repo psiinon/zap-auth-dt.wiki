@@ -7,4 +7,4 @@
 
 ZAP has failed to identify your app's session handling, so you will need to do that.
 
-For more details see [Session Handling](https://www.zaproxy.org/docs/authentication/concepts/#sessions-handling)
+For more details see [Session handling](https://www.zaproxy.org/docs/authentication/session-handling/)
