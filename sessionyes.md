@@ -8,5 +8,7 @@ Otherwise it will get overwritten if you run the Authentication Tester again. It
 
 ### Action: Change the Session handling to use the details you have identified
 
+For more details see [Session Management](https://www.zaproxy.org/docs/desktop/start/features/sessionmanagement/)
+
 ### Next step: [Identify a verification URL](noverif)
 
