@@ -1,6 +1,6 @@
 ## Action: Test your Context
 
-At this stage you should have a context which we beleive will handle authentication.
+At this stage you should have a context which we believe will handle authentication.
 Now we need to check if this is the case.
 
 ### Action 1: Create a new Automation plan 
