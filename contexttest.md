@@ -18,4 +18,9 @@ Specify:
 
 ### Action 3: Run the Automation plan
 
-### Next step: [Check the test automation plan](aftest1)
+### Action 4: Check if it worked
+
+Look in the History tab - you should see one or more authentication requests followed by the request to the URL you specified.
+
+Examine the responses to make sure that ZAP authenticated successfully - this could be as simple as checking the response to the request to the verification URL, but if you understand how your app works then you should be able to check more requests to assure yourself that it has worked correctly.
+
