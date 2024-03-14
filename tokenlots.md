@@ -6,4 +6,4 @@ You can do this using one of:
 
 #### Background
 
-Your app is an API with no login page, but you do have a single authentication token which you need to supply in a header.
+Your app is an API with no login page, but you do have a multiple authentication tokens which you need to supply in headers.
