@@ -1,4 +1,4 @@
-## Question: What happens when you run the auth tester?
+## Question: What happens when you run the Authentication Tester?
 
 * [Browser fails to launch](nobrowser)
 * [Login page not found](noaccess)
@@ -7,4 +7,9 @@
 * [Fails to identify verification URL](noverif)
 * [Everything passes](testgood)
 
-Background - will link to the auth tester and maybe give more context.
+#### Background
+
+The [Authentication Tester](https://www.zaproxy.org/blog/2023-05-23-authentication-tester/) will help us understand 
+which parts of the authentication process ZAP can automatically handle.
+
+If ZAP can automatically handle things then it will make your life easier.
