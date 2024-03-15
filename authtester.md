@@ -2,6 +2,7 @@
 
 * [Browser fails to launch](nobrowser)
 * [Login page not found](noaccess)
+* [Browser logs in, but app doesnt load in time](inittime)
 * [Fails to find username or password field](nofields)
 * [Fails to identify session](nosession)
 * [Fails to identify verification URL](noverif)
